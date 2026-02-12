@@ -23,10 +23,21 @@ password_input.send_keys("secret_sauce")
 boton_login= driver.find_element(By.XPATH, "//input[@id='login-button']")
 boton_login.click()
 
+
 webdriver_wait = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, "//div[contains(text(), 'Sauce Labs Backpack')]/../../..//button")))
 
 
 boton_agregar= driver.find_element(By.XPATH, "//div[contains(text(), 'Sauce Labs Backpack')]/../../..//button")
-boton_agregar.click()
+boton_agregar.click() 
+
+webdriver_wait = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, "//div[contains(text(), 'Sauce Labs Bolt T-Shirt')]/../../..//button")))
+
+boton_agregar= driver.find_element(By.XPATH,"//div[contains(text(), 'Sauce Labs Bolt T-Shirt')]/../../..//button")
+boton_agregar.click() 
+
+webdriver_wait = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, "//div[contains(text(), 'Bike')]/../../..//button")))
+
+boton_agregar= driver.find_element(By.XPATH,"//div[contains(text(), 'Bike')]/../../..//button")
+boton_agregar.click() 
 
 time.sleep(10)
